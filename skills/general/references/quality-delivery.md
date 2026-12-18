@@ -23,6 +23,34 @@ For substantial work, compare the actual result with the latest Outcome Blueprin
 
 ## Verification by Work Type
 
+First verify that the chosen outcome form is appropriate to the goal and audience. Then apply the relevant checks below; combine them when the deliverable spans multiple forms.
+
+### Point of View and Decision Work
+
+Check that the central claim or recommendation is explicit, meaningful, logically supported, fairly handles counterarguments, distinguishes evidence from interpretation, and gives the reader a useful implication or decision path.
+
+### Research and Source Materials
+
+Check provenance, source quality, freshness, coverage, traceability, organization, and reuse value. Make it easy to understand what is known, uncertain, disputed, and worth investigating next.
+
+### Articles and Written Content
+
+Check the reader promise, headline and opening, argument or narrative flow, clarity, specificity, evidence, originality, readability, and ending. Remove filler and unsupported claims. The piece should reward the reader's time, not merely contain the expected sections.
+
+### Audio
+
+Review the actual listening experience: opening, voice and delivery, structure, pacing, intelligibility, sound quality, transitions, and listener payoff. A script that reads well is not automatically a good audio production.
+
+### Video and Visual Media
+
+Review the actual rendered result, not only the storyboard or source project. Check the opening hook, visual clarity, story progression, pacing, motion, sound, emotional or informational payoff, and whether the piece feels native to its intended platform and audience. Reject technically valid but unengaging output, placeholder visuals, accidental UI, distortion, or slide-deck motion masquerading as finished video.
+
+### Interactive Experiences and Products
+
+Test real user journeys and important edge cases. Check usability, accessibility where relevant, responsiveness, correctness, reliability, performance, and whether interaction or functionality solves a real user need. A running demo is not proof of a useful product.
+
+### Existing Work-Type Checks
+
 ### Research
 
 Check source credibility, freshness, coverage, reasoning, factual support, uncertainty, and conclusion boundaries. Distinguish evidence from inference and recommendation. For market research, assess actual alternatives and competitor behavior, customer pain, demand signals, pricing or monetization evidence, and the limits of available evidence.
