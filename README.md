@@ -28,11 +28,6 @@ Key references:
 - [Quality and delivery](skills/general/references/quality-delivery.md)
 - [Evolution](skills/general/references/evolution.md)
 
-## Architecture and Principles
-
-- [Architecture overview](docs/architecture.md)
-- [Design principles](docs/design-principles.md)
-
 ## Project Adoption
 
 A project using this system should keep its own project context, task records, Domain Skills, source code, and deliverables in its repository. The shared repository provides the General Skill; it does not centralize every project's professional knowledge.
