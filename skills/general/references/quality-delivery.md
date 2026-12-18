@@ -11,6 +11,9 @@ For substantial work, compare the actual result with the latest Outcome Blueprin
 ## Quality Dimensions
 
 - **Goal alignment:** does the result solve the intended problem and create the intended value?
+- **Market relevance:** for market-facing work, is there evidence of a real audience, user need, demand, differentiation, viable distribution, and plausible willingness to pay where monetization is intended?
+- **Audience value:** does the result deserve the audience's time and attention? Is it useful, interesting, clear, memorable, credible, and appropriate to its audience?
+- **Medium-native quality:** does the result use the intended medium well, or has it been reduced to a cheaper-looking substitute (for example, a sequence of static slides with token motion presented as a finished video)?
 - **Blueprint alignment:** does the result match the agreed expected outcome?
 - **Completeness:** are required parts and important edge cases addressed?
 - **Correctness:** are facts, analysis, data, and implementation accurate?
@@ -22,11 +25,11 @@ For substantial work, compare the actual result with the latest Outcome Blueprin
 
 ### Research
 
-Check source credibility, freshness, coverage, reasoning, factual support, uncertainty, and conclusion boundaries. Distinguish evidence from inference and recommendation.
+Check source credibility, freshness, coverage, reasoning, factual support, uncertainty, and conclusion boundaries. Distinguish evidence from inference and recommendation. For market research, assess actual alternatives and competitor behavior, customer pain, demand signals, pricing or monetization evidence, and the limits of available evidence.
 
 ### Product and Creative Design
 
-Check alignment with users and intended experience, coverage of important flows or content, consistency, scope, and observable acceptance criteria. Review against the approved direction or representative sample.
+Check alignment with users and intended experience, coverage of important flows or content, consistency, scope, and observable acceptance criteria. Review against the approved direction or representative sample. For public-facing creative work, evaluate the actual audience experience—not just the production file or technical rendering. Ask whether the opening earns attention, the middle sustains interest, the message is clear and worthwhile, and the ending leaves the audience with a useful thought or action.
 
 ### Architecture
 
@@ -42,11 +45,13 @@ Check clarity, completeness, links, terminology, consistency, and whether the do
 
 ### Delivery and Publication
 
-Check that artifacts exist, are complete, are stored in the intended location, and are published only when appropriate. Inspect the published result when publication is claimed.
+Check that artifacts exist, are complete, are stored in the intended location, and are published only when appropriate. Inspect the published result when publication is claimed. Confirm that the delivered format serves its intended audience and use; technical completion alone is not proof of a successful deliverable.
 
 ## Evidence Standards
 
-Prefer direct evidence: test and build output, GitHub Actions results and logs, PR checks and review feedback, data reconciliation, inspected repository files, actual published pages, and explicit user acceptance.
+Prefer direct evidence: test and build output, GitHub Actions results and logs, PR checks and review feedback, data reconciliation, inspected repository files, actual published pages, audience feedback, usage or conversion data, and explicit user acceptance.
+
+For uncertain market or audience hypotheses, use proportionate validation such as customer interviews, prototype tests, small audience tests, retention or completion signals, willingness-to-pay tests, or competitor and pricing research. Do not claim market validation from opinions or an attractive mockup alone.
 
 If a test could not be run, state why and what remains unverified. Do not infer a passing result from a code edit or an unobserved workflow.
 
