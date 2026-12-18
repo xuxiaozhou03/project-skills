@@ -49,7 +49,6 @@ Review the actual rendered result, not only the storyboard or source project. Ch
 
 Test real user journeys and important edge cases. Check usability, accessibility where relevant, responsiveness, correctness, reliability, performance, and whether interaction or functionality solves a real user need. A running demo is not proof of a useful product.
 
-### Existing Work-Type Checks
 
 ### Research
 
