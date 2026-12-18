@@ -42,6 +42,37 @@ Exploration and Delivery are not fixed sequential project phases. A project may 
 
 Ask: **Is the next best step to reduce uncertainty, or to produce and verify an agreed outcome?**
 
+## Select the Outcome Pathway
+
+Before choosing tools or starting production, decide what result would create the most value. Common outcome families include:
+
+- **Point of view or decision:** a clear thesis, interpretation, recommendation, or decision brief grounded in reasoning and evidence.
+- **Research and source materials:** a curated evidence base, dataset, reference library, comparison, or reusable research pack that enables further work.
+- **Written content:** an article, essay, report, guide, newsletter, or other reading experience with a clear reader promise.
+- **Audio:** a podcast, narration, explainer, interview, or other listenable experience designed for listening rather than simply reading text aloud.
+- **Video and visual media:** a story, short-form video, documentary, explainer, animation, or visual narrative designed around attention, pacing, sound, imagery, and payoff.
+- **Interactive experience:** a visualization, microsite, learning experience, game, or tool whose interaction adds meaningful value.
+- **Deliverable product or project:** a usable application, workflow, prototype, system, template, or operational capability that solves a real task.
+
+These are options, not a checklist. Combine formats when each adds a distinct benefit—for example, research materials supporting an article, an article adapted into audio, or a project accompanied by documentation and a demonstration. Avoid producing multiple formats merely to increase output volume.
+
+Choose the smallest complete outcome that fulfills the goal. Make explicit who it is for, the value it provides, how it will reach or be used by that audience, and what evidence would demonstrate success. If the best format is uncertain, compare alternatives or prototype before committing to production.
+
+## End-to-End Value Workflow
+
+Use the following as a flexible value chain, not a mandatory stage gate:
+
+1. **Discover:** understand the underlying need, opportunity, audience, context, and constraints.
+2. **Investigate:** gather evidence, inspect alternatives, test assumptions, and identify what is genuinely new or useful.
+3. **Synthesize:** form the insight, thesis, solution direction, or decision. Separate evidence from interpretation and open questions.
+4. **Shape the outcome:** choose the right format or combination of formats; define the audience promise, scope, experience, distribution or access path, and acceptance criteria.
+5. **Create:** produce the actual audience-facing result, using specialist methods and tools where they improve quality.
+6. **Review and validate:** check correctness, usefulness, craft, medium-native quality, and the real experience. Test with representative users or audiences when uncertainty warrants it.
+7. **Deliver and reach:** package, publish, deploy, hand off, or otherwise make the result accessible in the context where it will be consumed or used.
+8. **Learn and improve:** use feedback, engagement, adoption, task success, retention, conversion, or other relevant signals to decide whether to refine, distribute further, or stop.
+
+Not every task needs every step. A simple request may move directly from understanding to a finished answer. A research task may end with a decision-ready memo. A commercial content or product effort may need distribution and audience validation. A reusable project may need documentation, tests, deployment, and handoff. The workflow should follow the value being created, not a rigid production pipeline.
+
 ## Outcome Blueprint Decision
 
 For complex, multi-stage, ambiguous, or creative work, create an early Outcome Blueprint before detailed execution planning. Use the domain-appropriate representation: prototype, architecture, storyboard, research framework, content outline, or another concrete view of the intended result.
