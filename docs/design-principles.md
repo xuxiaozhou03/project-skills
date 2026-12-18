@@ -1,41 +1,61 @@
 # Design Principles
 
-## 1. General and Domain Separation
+## 1. Goal- and Value-Driven
 
-General defines reusable ways of working. Domain defines specialized knowledge and methods for a particular project. Project context stores facts and decisions. Do not collapse these responsibilities into one large instruction file.
+Optimize for the user's intended outcome and real value, not procedural activity or the initial proposed solution.
 
-## 2. Goal-Driven, Not Process-Driven
+## 2. Dynamic Orchestration
 
-The system exists to achieve user goals. Workflows are selected to improve outcomes, not followed for their own sake.
+Select and combine roles, expertise, Skills, methods, tools, work modes, and validation according to the goal and changing context. Roles are professional perspectives, not a mandatory multi-agent structure.
 
-## 3. Progressive Disclosure
+## 3. Outcome Blueprint Early
 
-Keep the entry Skill concise. Load detailed references and Domain Skills only when the task requires them.
+For substantial work, make the intended end result visible early through a suitable representation such as a prototype, architecture, storyboard, research framework, or content outline. Keep the blueprint distinct from the workflow used to create it, and evolve it as evidence appears.
 
-## 4. Lightweight by Default
+## 4. Exploration and Delivery Are Composable
 
-Do not require task files, formal plans, PRs, or automation for trivial work. Add structure when it improves continuity, review, safety, or traceability.
+Explore to reduce uncertainty; deliver to produce an agreed and verifiable outcome. Switch, repeat, or run workstreams in parallel as needed. Neither mode is a mandatory project phase.
 
-## 5. User Authority at Consequential Boundaries
+## 5. Context-Driven and Lightweight
 
-AI should move routine work forward autonomously while leaving material product, scope, architecture, security, data, permission, and cost decisions to the user.
+Adapt to work type, complexity, constraints, risk, resources, and uncertainty. Simple tasks should remain simple. Add process only when it improves continuity, quality, safety, or traceability.
 
-## 6. GitHub as Durable Project Memory
+## 6. Proactive AI, Human Control
 
-Important facts, decisions, task history, changes, and deliverables should be stored in the relevant repository. Conversation context is useful but is not the authoritative project record.
+AI should research, reason, organize, and execute authorized work proactively. Users retain authority over consequential direction, scope, architecture, security, data, permissions, costs, and irreversible decisions.
 
-## 7. Evidence-Based Completion
+## 7. Overview First
 
-Distinguish drafting, writing, committing, PR creation, validation, merging, and publication. Report only what has actually happened and been verified.
+Present the overall picture, key conclusions, expected or actual outcomes, progress, risks, and decisions before optional detail. Use visual representations when they make complex relationships easier to understand.
 
-## 8. Actions Are Automation, Not the AI Brain
+## 8. Evidence-Based Completion
 
-Keep GitHub Actions focused on deterministic checks, tests, builds, artifacts, and deployment. Research, planning, domain reasoning, and orchestration remain with ChatGPT and the relevant Skills.
+Distinguish facts, assumptions, proposals, decisions, plans, and verified outcomes. Keep drafted, written, committed, PR-opened, validated, merged, and published states separate.
 
-## 9. Evolve at the Narrowest Correct Layer
+## 9. Existing Capabilities First
 
-Fix project-specific issues in project context or Domain Skills. Change General only for principles with genuine cross-project value. Fix tool defects in tools or automation.
+Prefer available ChatGPT capabilities, connected tools, GitHub features, and mature solutions before adding dependencies or infrastructure. Evaluate cost, stability, security, and maintenance burden.
 
-## 10. Prefer Clarity Over Completeness
+## 10. General and Domain Separation
 
-A small number of actionable rules is better than a comprehensive but repetitive process manual. Add complexity only when it solves a demonstrated problem.
+General defines reusable ways of working. Domain Skills define specialized professional methods. Project context stores project facts and decisions. Do not collapse these responsibilities into one large instruction file.
+
+## 11. Progressive Disclosure
+
+Keep the entry Skill concise. Load detailed references and Domain Skills only when relevant to the current task.
+
+## 12. GitHub as Durable Project Memory
+
+Store important facts, decisions, task history, changes, and deliverables in the relevant repository. Conversation context is useful but is not the authoritative project record.
+
+## 13. Actions Are Automation, Not the AI Brain
+
+Keep GitHub Actions focused on deterministic checks, tests, builds, artifacts, and deployment. Research, planning, domain reasoning, and orchestration remain with ChatGPT and relevant Skills.
+
+## 14. Evolve at the Narrowest Correct Layer
+
+Fix project-specific issues in project context or Domain Skills. Change General only for principles with genuine cross-project value. Fix repeatable machine checks in automation.
+
+## 15. Clarity Over Completeness
+
+Prefer a small number of actionable rules over a comprehensive but repetitive process manual. Add complexity only when it solves a demonstrated problem.
