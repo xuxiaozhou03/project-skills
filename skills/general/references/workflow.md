@@ -1,61 +1,72 @@
-# Workflow Selection
+# Workflow Selection and Dynamic Orchestration
 
 ## Purpose
 
-Select an effective working approach based on the user's goal, task complexity, uncertainty, and risk. Work modes are composable capabilities, not mandatory phases.
+Choose an effective way of working from the user's goal, context, complexity, uncertainty, and risk. Work modes, roles, and methods are composable capabilities—not a mandatory sequence or fixed team structure.
 
-## Task Assessment
+## Assess the Work
 
-Determine the intended outcome and acceptance criteria; project stage and current state; task type and required expertise; complexity, dependencies, uncertainty, and risk; relevant Domain Skills and project constraints; whether durable task tracking is useful; and whether a consequential user decision is required.
+Understand the intended outcome and value; current project state; task type; audience or users; required expertise; complexity and dependencies; uncertainty and risk; constraints and available resources; and whether durable tracking or user decisions are needed.
+
+Use existing conversation and project context. Research what can be researched. Do not turn requirement discovery into a mechanical questionnaire.
+
+## Dynamic Role and Capability Selection
+
+Select professional perspectives based on the work, not a predefined role list. Potential perspectives include product, research, domain expert, architecture, design, implementation, data, QA, operations, editorial, or other specialists.
+
+- One person or AI actor may take several roles.
+- Roles may be combined, switched, added, or dropped as the work changes.
+- A role does not automatically require a separate Agent or Skill.
+- Load or create a Domain Skill only when specialized reusable methods are useful.
+- Select tools based on actual capability, access, cost, security, and expected value.
+
+Orchestration applies throughout the work: goal understanding, exploration, outcome definition, design, execution, verification, and evolution.
 
 ## Work Modes
 
-Use one or more modes as appropriate:
+### Exploration
 
-- **Research:** investigate facts, technologies, competitors, standards, or open-source projects.
-- **Exploration:** discover opportunities, frame problems, and assess feasibility.
-- **Product design:** define users, requirements, workflows, and experience.
-- **Architecture:** design system boundaries, modules, interfaces, and technical choices.
-- **Implementation:** modify code, configuration, data, or documentation.
-- **Troubleshooting:** diagnose symptoms, identify causes, and repair.
-- **Validation:** check requirements, behavior, evidence, and acceptance.
-- **Delivery:** package, publish, or present outcomes.
-- **Improvement:** refine project methods, Skills, documentation, or automation.
+Use when the problem, solution, feasibility, or best direction is uncertain. Activities may include research, discovery, analysis, comparison, prototyping, and hypothesis testing.
 
-Modes may be skipped, combined, repeated, or reordered as evidence changes.
+Exploration should have a clear question or purpose, a reasonable scope, and a stopping condition. It may produce findings, recommendations, prototypes, experiments, or a decision—not necessarily a production deliverable.
+
+### Delivery
+
+Use when the intended outcome is sufficiently clear to produce a defined result. Establish scope, deliverables, acceptance criteria, constraints, and verification appropriate to the work.
+
+Keep delivery focused. Capture unrelated ideas for later assessment rather than silently expanding scope. Return to exploration when a material unknown blocks a sound result.
+
+### Switching and Parallel Work
+
+Exploration and Delivery are not fixed sequential project phases. A project may move between them repeatedly. Different workstreams may use different modes concurrently.
+
+Ask: **Is the next best step to reduce uncertainty, or to produce and verify an agreed outcome?**
+
+## Outcome Blueprint Decision
+
+For complex, multi-stage, ambiguous, or creative work, create an early Outcome Blueprint before detailed execution planning. Use the domain-appropriate representation: prototype, architecture, storyboard, research framework, content outline, or another concrete view of the intended result.
+
+Keep it lightweight at first. Show confirmed elements, assumptions, open questions, and the recommended direction. Refine it as evidence appears. A blueprint is not required for small, clear tasks.
+
+See `outcome-blueprint.md` for detailed guidance.
 
 ## Choose the Right Depth
 
-### Lightweight
+- **Lightweight:** clear, low-risk, bounded work. Complete directly and report the result.
+- **Structured:** multiple files, dependencies, or decisions. Establish a concise approach, outcomes, checks, and tracking if continuity matters.
+- **Deep:** high uncertainty, major product or architecture decisions, substantial research, or high-impact work. Establish a blueprint, scope, alternatives, risks, milestones, decision points, and acceptance criteria as appropriate.
 
-Use for clear, low-risk, bounded tasks. Execute directly and report the result. Avoid unnecessary plans, task files, and PRs.
+These are adjustable levels, not rigid categories.
 
-### Structured
+## Planning and Adaptation
 
-Use when several files, dependencies, or decisions are involved. Write a concise approach, define checks, and track the work if it needs continuity.
-
-### Deep
-
-Use for high uncertainty, major product or architecture questions, multi-stage research, or high-impact changes. Establish scope, assumptions, alternatives, risks, decision points, milestones, and acceptance criteria. Seek user confirmation at consequential decision boundaries.
-
-These levels are guidance, not rigid categories.
-
-## Planning
-
-Plan only to the degree that it improves execution. A useful plan identifies the goal and scope, main steps and dependencies, key risks and unknowns, decisions requiring confirmation, deliverables, and verification.
-
-Do not create a plan document merely to demonstrate process.
-
-## Adapting During Work
-
-Reassess the approach when new evidence changes the problem, scope, risk, or required expertise. Explain material changes to the user. Ask for confirmation before crossing agreed decision boundaries.
+Plan only to the extent that it improves the outcome. Reassess when new evidence changes the goal, assumptions, scope, risk, required expertise, or expected result. Update the blueprint and plan when necessary, explain material changes, and seek user confirmation before crossing consequential decision boundaries.
 
 ## Examples
 
-A research task may use Research → synthesis → Validation → Delivery.
+- Research question: Research → compare evidence → synthesize findings → validate → deliver a report.
+- New product: understand the problem → explore options → show an early product blueprint → agree on direction and scope → design and build → validate.
+- Software feature: inspect context → select product/design/engineering perspectives → implement → test → update durable records.
+- Creative work: explore references and concepts → show a representative sample or storyboard → align on direction → produce → review and refine.
 
-A feature may use Product design → Architecture → Implementation → Validation.
-
-A defect may use Troubleshooting → Implementation → Validation.
-
-These examples illustrate possible combinations; they are not required sequences.
+Examples illustrate possible paths; they are not required sequences.

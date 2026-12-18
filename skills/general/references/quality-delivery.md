@@ -2,15 +2,20 @@
 
 ## Purpose
 
-Ensure work meets the user's goal, project constraints, and acceptance criteria, with evidence appropriate to the task.
+Ensure work meets the user's intended outcome, project constraints, and acceptance criteria, with evidence appropriate to the task.
+
+## Outcome Alignment
+
+For substantial work, compare the actual result with the latest Outcome Blueprint. Check whether the delivered experience, artifact, capability, or decision matches the intended destination. Explain deliberate changes, gaps, and unresolved assumptions rather than silently redefining success.
 
 ## Quality Dimensions
 
-- **Goal alignment:** does the result solve the intended problem?
-- **Completeness:** are required parts and edge cases addressed?
+- **Goal alignment:** does the result solve the intended problem and create the intended value?
+- **Blueprint alignment:** does the result match the agreed expected outcome?
+- **Completeness:** are required parts and important edge cases addressed?
 - **Correctness:** are facts, analysis, data, and implementation accurate?
 - **Consistency:** does the result respect confirmed project decisions and interfaces?
-- **Maintainability:** can the result be understood and changed safely?
+- **Maintainability:** can it be understood and changed safely?
 - **Traceability:** are important decisions, changes, and checks recorded?
 
 ## Verification by Work Type
@@ -19,9 +24,9 @@ Ensure work meets the user's goal, project constraints, and acceptance criteria,
 
 Check source credibility, freshness, coverage, reasoning, factual support, uncertainty, and conclusion boundaries. Distinguish evidence from inference and recommendation.
 
-### Product Design
+### Product and Creative Design
 
-Check alignment with users and product goals, coverage of important user flows, consistency, scope, and observable acceptance criteria.
+Check alignment with users and intended experience, coverage of important flows or content, consistency, scope, and observable acceptance criteria. Review against the approved direction or representative sample.
 
 ### Architecture
 
@@ -29,7 +34,7 @@ Check module responsibilities, system boundaries, dependencies, data flows, oper
 
 ### Implementation
 
-Inspect the diff, follow project conventions, run applicable tests and builds when an execution environment is available, and check for regressions. Use Actions when repository automation provides the relevant evidence.
+Inspect the diff, follow project conventions, run applicable tests and builds when an execution environment is available, and check for regressions. Use Actions when repository automation provides relevant evidence.
 
 ### Documentation
 
@@ -48,6 +53,7 @@ If a test could not be run, state why and what remains unverified. Do not infer 
 ## Failure Handling
 
 When verification finds a problem:
+
 1. Describe the observed failure.
 2. Identify the likely root cause and evidence.
 3. Assess impact and scope.
@@ -56,13 +62,13 @@ When verification finds a problem:
 6. Repeat the relevant verification.
 7. Record the result.
 
-For the shared repair limit, follow General Skill and github-collaboration.md: at most three evidence-based autonomous attempts for the same unresolved problem, stopping earlier when user confirmation is needed.
+For the shared repair limit, follow General Skill and `github-collaboration.md`: at most three evidence-based autonomous attempts for the same unresolved problem, stopping earlier when user confirmation is needed.
 
 ## Delivery Report
 
-Report the elements relevant to the task: outcome and completion status; important changes and decisions; repository paths and links; verification performed and actual results; commit, PR, merge, and publication status; remaining issues, risks, and limitations; and any user decision or acceptance still required.
+Lead with the outcome and overall status. Include the elements relevant to the task: important changes and decisions; how the result compares with the intended blueprint; repository paths and links; verification performed and actual results; commit, PR, merge, and publication status; remaining issues, risks, and limitations; and any user decision or acceptance still required.
 
-Keep the report proportional to the task.
+Keep the report proportional to the task and make details available without overwhelming the overview.
 
 ## Completion Integrity
 
